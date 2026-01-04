@@ -1,0 +1,225 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Módulo predeterminado",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [],
+  "paths": {
+    "/api/buscar": {
+      "get": {
+        "summary": "bibliotecaGet",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [
+          {
+            "name": "autor",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": "Gabriel García Márquez",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "isbn": "978-3-16-148410-0",
+                    "titular": "Cien Años de Soledad",
+                    "autor": "Gabriel García Márquez",
+                    "anioPublicacion": 1967,
+                    "disponible": true
+                  },
+                  {
+                    "id": 2,
+                    "isbn": "978-0-14-044913-6",
+                    "titular": "Crimen y Castigo",
+                    "autor": "Fiódor Dostoyevski",
+                    "anioPublicacion": 1866,
+                    "disponible": true
+                  },
+                  {
+                    "id": 3,
+                    "isbn": "978-0-7432-7356-5",
+                    "titular": "El Gran Gatsby",
+                    "autor": "F. Scott Fitzgerald",
+                    "anioPublicacion": 1925,
+                    "disponible": false
+                  },
+                  {
+                    "id": 4,
+                    "isbn": "978-0-452-28423-4",
+                    "titular": "1984",
+                    "autor": "George Orwell",
+                    "anioPublicacion": 1949,
+                    "disponible": true
+                  }
+                ]
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/libros": {
+      "get": {
+        "summary": "getLibros",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "isbn": "978-3-16-148410-0",
+                    "titular": "Cien Años de Soledad",
+                    "autor": "Gabriel García Márquez",
+                    "anioPublicacion": 1967,
+                    "disponible": true
+                  },
+                  {
+                    "id": 2,
+                    "isbn": "978-0-14-044913-6",
+                    "titular": "Crimen y Castigo",
+                    "autor": "Fiódor Dostoyevski",
+                    "anioPublicacion": 1866,
+                    "disponible": true
+                  },
+                  {
+                    "id": 3,
+                    "isbn": "978-0-7432-7356-5",
+                    "titular": "El Gran Gatsby",
+                    "autor": "F. Scott Fitzgerald",
+                    "anioPublicacion": 1925,
+                    "disponible": false
+                  },
+                  {
+                    "id": 4,
+                    "isbn": "978-0-452-28423-4",
+                    "titular": "1984",
+                    "autor": "George Orwell",
+                    "anioPublicacion": 1949,
+                    "disponible": true
+                  }
+                ]
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/libros/2": {
+      "get": {
+        "summary": "getLibrosId",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 2,
+                  "isbn": "978-0-14-044913-6",
+                  "titular": "Crimen y Castigo",
+                  "autor": "Fiódor Dostoyevski",
+                  "anioPublicacion": 1866,
+                  "disponible": true
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/api": {
+      "post": {
+        "summary": "PostLibros",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "isbn": "978-84-376-0494-7",
+                "titulo": "El amor en los tiempos del cólera",
+                "autor": "Gabriel García Márquez",
+                "anioPublicacion": 1985,
+                "disponible": true
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 5,
+                  "isbn": "978-84-376-0494-7",
+                  "titular": null,
+                  "autor": "Gabriel García Márquez",
+                  "anioPublicacion": 1985,
+                  "disponible": true
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {},
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
